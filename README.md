@@ -28,6 +28,5 @@ TC11	Cart	Rapid clicking on 'Add to cart'	Negative	User is logged in on saucedem
 2. Click 'Add to cart' several times quickly"	Quantity stays at 1 and the badge shows 1			
 TC12	Product Details	Product page as problem_user	Negative	User is on the login page	problem_user / secret_sauce	"1. Log in as problem_user
 2. Open a product
-3. Check image and buttons"	Correct image shown and buttons work (bugs expected here; log defects for failures)		
-TC13verify the credentials 
+3. Check image and buttons"	Correct image shown and buttons work (bugs expected here; log defects for failures)
 <img width="2458" height="723" alt="image" src="https://github.com/user-attachments/assets/f7adab86-66d8-4754-ad62-a03b1ea0c9f7" />
